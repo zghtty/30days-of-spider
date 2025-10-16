@@ -1,0 +1,26 @@
+import re
+
+# 只匹配一次 成功返回对象  失败为None
+# print(re.search('[a]', 'abcdefg').group())
+# print(re.search('[x]', 'abcdefg'))  # 匹配失败为None
+# print(re.search('[ab]', 'abcdefg'))
+# print(re.search('[A-Z]', 'abcdefg'))
+# print(re.search('[a-z]', 'abcdefg'))
+# print(re.search('[A-Za-z]', 'abcdefg'))
+# print(re.search('\d', 'abcdefg'))
+# print(re.search('[a-z]', '123abcdefg'))
+# print(re.search('\d', '123abcdefg'))
+# print(re.search('\D', '123abcdefg'))
+# print(re.search('\w', '123abcdefg'))
+# print(re.search('\W', '123abcdefg'))
+# print(re.search('\d{2}', '123abcdefg'))
+# print(re.search('\d{5}', '123abcdefg'))
+# print(re.search('\d{2,5}', '123abcdefg'))
+# print(re.search('\d{2,}', '123abcdefg'))
+# print(re.search('a', '123abcdefg'))
+# print(re.search('^a', '123abcdefg'))
+# print(re.search('^\d', '123abcdefg'))
+# print(re.search('1[3-9]\d{9}', '18826123678'))
+# print(re.search('1[3-9]\d{9}', '18826123678123'))
+# print(re.search('^1[3-9]\d{9}$', '18826123678123'))
+print(re.search('^1[3-9]\d{9}$', '18826123678'))

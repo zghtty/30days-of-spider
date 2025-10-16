@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /*ul li{*/
+        /*ul的儿子li 直接子元素li*/
+        /*ul>li{*/
+        /*ul后面紧贴着的li*/
+        /*ul+li{*/
+        /*后面所有的同级li都选中*/
+        ul~li{
+            width: 100px;
+            height: 100px;
+            border: 1px solid #ee00ff;
+            border-radius: 50px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+<ul>
+    <li></li>
+    <li></li>
+    <li>
+        <ol>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ol>
+    </li>
+    <li></li>
+</ul>
+<li>ul后面的li</li>
+<li>ul后面的li</li>
+<li>ul后面的li</li>
+
+</body>
+</html>
